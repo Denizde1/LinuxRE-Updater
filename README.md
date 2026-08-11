@@ -1,2 +1,5 @@
-This a .sh script for update all system packages on popular Linux distributions.
-You need to run "sudo bash /path/to/your/download/folder/script.sh" command to update your system.
+## About
+
+**LinuxRE-Updater is the successor to [Denizde1/Update-Script].**
+
+It builds upon the original project and is specifically designed to handle updates for LinuxRE.
